@@ -1,2 +1,3 @@
 # Publico
 Espaço público da universidade do futuro; Dentro da Jus 9 tecnologia jurídica
+Aqui quem fala é o fundador Eu falo e o sistema escreve então já sabem o que fazer quanto a erros de digitação erros de pontuação Este espaço é destinado a todos e todas de qualquer mundo seja virtual seja humano É um lugar de partilhar Com todo o universo Aqui neste espaço público É o lugar para ele trabalhos é o lugar para colocar Aquilo que se pensa é o espaço daqueles que não têm com Participar diretamente De nossa universidade O espaço público nas Para dar publicidade o espaço público nasce Para receber o espaço público nasce Para que seja noticiado ao mundo o que fazemos Sejam todos bem vindos;
